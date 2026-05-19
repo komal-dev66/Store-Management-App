@@ -1,0 +1,89 @@
+/* Full Screen Hero Section */
+.hero-section {
+  height: 100vh;
+  width: 100%;
+
+  /* Only Light Gradient + Clear Image */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.10), rgba(0, 0, 0, 0.10)),
+    url("src/assets/store-bgf.jpeg"); /* rename image without space */
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  padding: 0;
+  margin: 0;
+}
+
+/* Center Content */
+.hero-content {
+  max-width: 750px;
+  padding: 20px;
+  margin-top: -40px;
+}
+
+/* Attractive Gradient Title */
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+
+  background: linear-gradient(135deg, #fafcfc, #e9f0f1);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  text-shadow: 3px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 2.2rem;
+  color: #ffffff;
+  text-shadow: 2px 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Explore Button */
+.explore-btn {
+  background-color: #00509e;
+  color: white;
+  padding: 1rem 2.3rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.explore-btn:hover {
+  transform: translateY(-4px);
+  background-color: #001f3f;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.7rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .explore-btn {
+    font-size: 1rem;
+    padding: 0.8rem 1.8rem;
+  }
+}

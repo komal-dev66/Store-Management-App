@@ -1,0 +1,147 @@
+/* Header.css
+   Compatible with the Header.jsx you provided
+   Works with Bootstrap present (you already import bootstrap.css)
+*/
+
+/* Target the header that uses bg-info in your JSX */
+header.bg-info {
+  /* keep Bootstrap bg-info but make it slightly less saturated */
+  background-image: linear-gradient(rgba(0,0,0,0.03), rgba(0,0,0,0.03)), var(--bs-bg);
+  padding: 0.5rem 1rem; /* override small padding if needed */
+}
+
+/* Left brand area */
+header.bg-info .ms-4 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Logo */
+header.bg-info img {
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+/* Brand text */
+header.bg-info .text-white p,
+header.bg-info .text-white small {
+  color: #ffffff;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.15);
+}
+
+/* Right side container for links & avatar */
+header.bg-info .me-3 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* Buttons - tighten appearance */
+header.bg-info .btn {
+  border-width: 1px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.2px;
+}
+
+/* Outline button (Login) slightly transparent */
+header.bg-info .btn-outline-light {
+  background: transparent;
+  border-color: rgba(255,255,255,0.85);
+  color: #fff;
+}
+
+/* Primary light button (Sign Up) */
+header.bg-info .btn.btn-light {
+  background: #ffffff;
+  color: #0d6efd; /* bootstrap primary color-ish */
+  border-color: rgba(255,255,255,0.85);
+}
+
+/* Disabled / Registered button style (for the 'Registered' button) */
+header.bg-info .btn[aria-disabled="true"],
+header.bg-info .btn.btn-disabled,
+header.bg-info .btn[disabled] {
+  opacity: 0.72;
+  pointer-events: none;
+  filter: grayscale(4%);
+}
+
+/* Avatar button (circle) - ensure perfect round and center text */
+header.bg-info .btn.rounded-circle {
+  width: 44px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Avatar initials color */
+header.bg-info .btn.rounded-circle .fw-bold {
+  color: #0d6efd; /* text color inside avatar */
+}
+
+/* Dropdown card (profile menu) */
+header.bg-info .card.position-absolute {
+  border: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(8, 15, 25, 0.12);
+}
+
+/* List group items inside dropdown */
+header.bg-info .list-group-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1f2d3d;
+  background: #fff;
+}
+
+header.bg-info .list-group-item:hover {
+  background: #f6f8fb;
+}
+
+/* Logout in dropdown - red style */
+header.bg-info .list-group-item.text-danger {
+  color: #c82333 !important;
+}
+
+/* Make nav links scroll horizontally if too many items on small screens */
+header.bg-info .me-3 {
+  gap: 0.5rem;
+}
+@media (max-width: 768px) {
+  header.bg-info .me-3 {
+    overflow-x: auto;
+    padding-right: 0.6rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* reduce spacing for small screens */
+  header.bg-info .ms-4 {
+    gap: 0.6rem;
+  }
+
+  header.bg-info .text-white p {
+    font-size: 0.95rem;
+  }
+
+  header.bg-info .btn {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* Small accessibility tweak: visible focus state */
+header.bg-info .btn:focus,
+header.bg-info .list-group-item:focus {
+  outline: 3px solid rgba(13,110,253,0.18);
+  outline-offset: 2px;
+  box-shadow: none;
+}

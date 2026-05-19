@@ -1,0 +1,145 @@
+/* Background */
+.background2 {
+  background: linear-gradient(135deg, #f7faff, #e9f1ff);
+  min-height: 100vh;
+  padding: 30px 0;
+}
+
+/* Product Card */
+.card.product-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card.product-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 22px rgba(0,0,0,0.18);
+}
+
+/* Image Section */
+.card-image {
+  width: 100%;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.card-image img {
+  max-width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: 15px 15px 0 0;
+  transition: transform 0.3s ease;
+}
+
+.card-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Content */
+.card-body {
+  padding: 18px 22px;
+  text-align: left; /* ✨ very important for clean alignment */
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+/* Description Section (Perfect alignment) */
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.product-info p {
+  margin: 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.product-info strong {
+  width: 110px;   /* alignment FIX */
+  display: inline-block;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Checkbox Row */
+.stock-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stock-row input {
+  transform: scale(1.25);
+}
+
+/* Buttons */
+.card-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-primary, .btn-danger, .btn-success {
+  border-radius: 10px;
+  padding: 8px 17px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+/* Buy Now */
+.btn-primary {
+  background-color: #3498db;
+  color: white;
+}
+.btn-primary:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+/* Delete */
+.btn-danger {
+  background-color: #e74c3c;
+  color: white;
+}
+.btn-danger:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* Add to Cart */
+.btn-success {
+  background-color: #27ae60;
+  color: white;
+}
+.btn-success:hover {
+  background-color: #1e8449;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-image img {
+    max-height: 200px;
+  }
+}

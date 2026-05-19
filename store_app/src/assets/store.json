@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "9cfb",
+      "description": "Bold. Refined. Legendary.",
+      "category": "Mens",
+      "supplier": "Dominion Scents",
+      "productName": "Storm Ember",
+      "productPrice": "15",
+      "quantity": "909",
+      "instock": true
+    },
+    {
+      "id": "3372",
+      "description": "Unforgettable scent for the unforgettable man",
+      "productName": "Dominion Scents",
+      "productPrice": "3600",
+      "category": "Mens",
+      "supplier": "Prime Aura",
+      "quantity": "50"
+    }
+  ]
+}
